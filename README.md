@@ -4,6 +4,8 @@ ESP32 firmware (PlatformIO, Arduino framework) that drives the three DC motors o
 
 > **Status:** archived. Kept as-is for reference.
 
+This firmware ran on the rover entered in NASA's Human Exploration Rover Challenge (HERC) 2025, where it placed 6th worldwide.
+
 ## How it works
 
 Every control cycle (fixed at 20 ms):
